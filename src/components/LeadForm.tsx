@@ -199,7 +199,7 @@ export function LeadForm({ onSubmit }: LeadFormProps) {
           <Input
             id="telefono"
             type="tel"
-            placeholder="Ej. +34 600 123 456"
+            placeholder="Ej. +57 123 456 7890"
             value={formData.Telefono}
             onChange={(e) => handleInputChange("Telefono", e.target.value)}
             className={errors.Telefono ? "border-destructive" : ""}
