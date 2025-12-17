@@ -223,7 +223,7 @@ export function LeadForm({ onSubmit }: LeadFormProps) {
             </SelectTrigger>
             <SelectContent>
               <SelectItem value="Comprar vivienda">Comprar vivienda</SelectItem>
-              <SelectItem value="Alquilar vivienda">Alquilar vivienda</SelectItem>
+              <SelectItem value="Arrendar vivienda">Alquilar vivienda</SelectItem>
               <SelectItem value="Invertir en inmuebles">Invertir en inmuebles</SelectItem>
               <SelectItem value="Otro">Otro</SelectItem>
             </SelectContent>
@@ -267,7 +267,7 @@ export function LeadForm({ onSubmit }: LeadFormProps) {
           </Label>
           <Input
             id="zona"
-            placeholder="Ej. Centro Madrid, Malasaña..."
+            placeholder="Ej. Bogotá Norte..."
             value={formData.ZonaBarrio}
             onChange={(e) => handleInputChange("ZonaBarrio", e.target.value)}
             className={errors.ZonaBarrio ? "border-destructive" : ""}
@@ -285,7 +285,7 @@ export function LeadForm({ onSubmit }: LeadFormProps) {
         </Label>
         <Input
           id="presupuesto"
-          placeholder="Ej. 350.000 €, hasta 500.000 €, entre 400.000 y 450.000 €"
+          placeholder="Ej. 500.000.000 COP, hasta 500.000.000 COP, entre 400.000.000 y 550.000.000 COP"
           value={formData.Presupuesto}
           onChange={(e) => handleInputChange("Presupuesto", e.target.value)}
           className={errors.Presupuesto ? "border-destructive" : ""}
@@ -351,7 +351,7 @@ export function LeadForm({ onSubmit }: LeadFormProps) {
         </Label>
         <Textarea
           id="mensaje"
-          placeholder="Ej. Busco piso de 3 habitaciones en Madrid centro, con garaje, presupuesto máximo 450.000 €, para mudarme antes de verano."
+          placeholder="Ej. Busco apartamento de 3 habitaciones en Bogotá norte, con garaje, presupuesto máximo 450.000.000 COP, para mudarme antes de junio."
           value={formData.Mensaje}
           onChange={(e) => handleInputChange("Mensaje", e.target.value)}
           className={`min-h-[120px] ${errors.Mensaje ? "border-destructive" : ""}`}
